@@ -4,7 +4,7 @@ import numpy as np
 import random
 import matplotlib.pyplot as plt
 
-from keras.utils import to_categorical
+from tensorflow.keras.utils import to_categorical
 
 def load(dataset_path,subset):
     rows = open(dataset_path+subset).read().strip().split("\n")[1:]

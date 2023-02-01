@@ -1,4 +1,4 @@
-from keras.models import load_model
+from tensorflow.keras.models import load_model
 from dataset import load_dataset
 
 def predict_imgs(X_test):

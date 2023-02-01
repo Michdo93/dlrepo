@@ -10,7 +10,7 @@ from sensor_msgs.msg import Image
 from geometry_msgs.msg import Twist
 from nav_msgs.msg import Odometry
 
-from keras.models import load_model
+from tensorflow.keras.models import load_model
 
 class ImageFeeder():
     def __init__(self):
